@@ -4,7 +4,7 @@
   "private": true,
   "description": "Fixture: first-party code calls minimatch.braceExpand (reachable) and cookie.serialize but never cookie.parse (unreachable).",
   "dependencies": {
-    "minimatch": "3.0.4",
-    "cookie": "0.4.1"
+    "minimatch": "3.1.4",
+    "cookie": "0.7.0"
   }
 }

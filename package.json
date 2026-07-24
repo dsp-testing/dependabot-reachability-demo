@@ -1,0 +1,10 @@
+{
+  "name": "first-party-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fixture: first-party code calls minimatch.braceExpand (reachable) and cookie.serialize but never cookie.parse (unreachable).",
+  "dependencies": {
+    "minimatch": "3.0.4",
+    "cookie": "0.4.1"
+  }
+}
